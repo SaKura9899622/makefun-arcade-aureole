@@ -1,0 +1,4 @@
+out/
+scripts/.tmp-shots/
+*.log
+.DS_Store
